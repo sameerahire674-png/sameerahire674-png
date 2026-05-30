@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sameer Ahire</h1>
 <h3 align="center">Java Backend Developer | Spring Boot Enthusiast 🚀</h3>
 
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=sameerahire674-png&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
