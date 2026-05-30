@@ -2,10 +2,6 @@
 <h3 align="center">Java Backend Developer | Spring Boot Enthusiast 🚀</h3>
 
 <p align="center">
-  <img src="https://res.cloudinary.com/dcehtpeqy/image/upload/v1780140849/sam_wymgce.jpg" width="150"/>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=sameerahire674-png&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
@@ -57,7 +53,7 @@
 
 ### 🛠️ Languages and Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,git,github,aws,postman" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,git,github,aws,vscode" />
 </p>
 
 ---
