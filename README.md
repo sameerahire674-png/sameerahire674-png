@@ -31,10 +31,6 @@
 <img src="https://img.icons8.com/color/48/linkedin.png" height="30" width="40"/>
 </a>
 
-<a href="https://instagram.com/sameerahire_7245" target="_blank">
-<img src="https://img.icons8.com/color/48/instagram-new.png" height="30" width="40"/>
-</a>
-
 <a href="https://www.hackerrank.com/profile/sameerahire674" target="_blank">
 <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo.png" height="30" width="40"/>
 </a>
